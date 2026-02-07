@@ -1,0 +1,892 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{tsoi_blood_type_screenshot}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=740ec99926405ce12b74d93f2267db51}{%
+           family={(Band)},
+           familyi={(\bibinitperiod},
+           given={Kino},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{740ec99926405ce12b74d93f2267db51}
+      \strng{fullhash}{740ec99926405ce12b74d93f2267db51}
+      \strng{fullhashraw}{740ec99926405ce12b74d93f2267db51}
+      \strng{bibnamehash}{740ec99926405ce12b74d93f2267db51}
+      \strng{authorbibnamehash}{740ec99926405ce12b74d93f2267db51}
+      \strng{authornamehash}{740ec99926405ce12b74d93f2267db51}
+      \strng{authorfullhash}{740ec99926405ce12b74d93f2267db51}
+      \strng{authorfullhashraw}{740ec99926405ce12b74d93f2267db51}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Visual documentation from the "Gruppa Krovi" music video.}
+      \field{title}{Screenshot of Viktor Tsoi from the "Gruppa Krovi" (Blood Type) Music Video}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{1988}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=01tPfCNfYLg
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=01tPfCNfYLg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{albright2011policy}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=fb5f3a75179a4672141fa42436cd6513}{%
+           family={Albright},
+           familyi={A\bibinitperiod},
+           given={Neal},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{fullhash}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{fullhashraw}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{bibnamehash}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{authorbibnamehash}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{authornamehash}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{authorfullhash}{fb5f3a75179a4672141fa42436cd6513}
+      \strng{authorfullhashraw}{fb5f3a75179a4672141fa42436cd6513}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{annotation}{This article argues that Western rock music and the technology behind it—specifically electricity—undermined Soviet ideology by fostering a cultural rebellion that highlighted the technological and social superiority of the West.}
+      \field{journaltitle}{Historical Perspectives: Santa Clara University Undergraduate Journal of History, Series II}
+      \field{number}{14}
+      \field{title}{A Policy of Rock: How Rock and Roll Undermined the Communist Revolution in Cold War Russia}
+      \field{volume}{16}
+      \field{year}{2011}
+      \true{nocite}
+      \field{pages}{143\bibrangedash 164}
+      \range{pages}{22}
+      \verb{urlraw}
+      \verb http://scholarcommons.scu.edu/historical-perspectives/vol16/iss1/14
+      \endverb
+      \verb{url}
+      \verb http://scholarcommons.scu.edu/historical-perspectives/vol16/iss1/14
+      \endverb
+    \endentry
+    \entry{anderson2006viktor}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=f5b270bb173cd1b1205fd4c48b93386d}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={Rebecca\bibnamedelima Diane},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {University of Alberta}%
+      }
+      \list{location}{1}{%
+        {Edmonton, Alberta}%
+      }
+      \strng{namehash}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{fullhash}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{fullhashraw}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{bibnamehash}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{authorbibnamehash}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{authornamehash}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{authorfullhash}{f5b270bb173cd1b1205fd4c48b93386d}
+      \strng{authorfullhashraw}{f5b270bb173cd1b1205fd4c48b93386d}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Viktor Tsoi, Rock Star as Soviet Hero: Individual Resistance in the Lermontov Tradition}
+      \field{type}{Master's thesis}
+      \field{year}{2006}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://doi.org/10.7939/R3T43J94V
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.7939/R3T43J94V
+      \endverb
+    \endentry
+    \entry{astafyev1982ragu}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=e253b864dd66415d2125438cc5bc3cb2}{%
+           family={Astafyev},
+           familyi={A\bibinitperiod},
+           given={Viktor},
+           giveni={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{fullhash}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{fullhashraw}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{bibnamehash}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{authorbibnamehash}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{authornamehash}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{authorfullhash}{d2a01dcc0d75a7626ea71110455855fd}
+      \strng{authorfullhashraw}{d2a01dcc0d75a7626ea71110455855fd}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Photograph of a critical article from Komsomolskaya Pravda attacking the band Mashina Vremeni; this visual source demonstrates the state's ideological campaign against rock music during the Brezhnev stagnation.}
+      \field{journaltitle}{Komsomolskaya Pravda}
+      \field{month}{4}
+      \field{title}{Ragu iz siney ptitsy (Рагу из синей птицы) [Stew of Blue Bird]}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{1982}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://sovietguitars.com/print.php?plugin:forum.281445
+      \endverb
+      \verb{url}
+      \verb https://sovietguitars.com/print.php?plugin:forum.281445
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{bbc_tsoi_photo}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3bcfea2f189f0839ca5746e02b910cf8}{%
+           family={{BBC News}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{fullhash}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{fullhashraw}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{bibnamehash}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{authorbibnamehash}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{authornamehash}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{authorfullhash}{3bcfea2f189f0839ca5746e02b910cf8}
+      \strng{authorfullhashraw}{3bcfea2f189f0839ca5746e02b910cf8}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Captures Viktor Tsoi performing in 1986, illustrating the raw energy and charisma that allowed him to connect with the Soviet youth and become a figurehead for the Perestroika-era cultural shift.}
+      \field{title}{Viktor Tsoi at a concert in 1986}
+      \field{urlday}{6}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://ichef.bbci.co.uk/news/1536/cpsprodpb/15095/production/_114056168_tsoi_cut2.jpg.webp
+      \endverb
+      \verb{url}
+      \verb https://ichef.bbci.co.uk/news/1536/cpsprodpb/15095/production/_114056168_tsoi_cut2.jpg.webp
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{wikimedia_rock_on_bones}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=93d707cc77f037fd02e1c8cfa75317cf}{%
+           family={Commons},
+           familyi={C\bibinitperiod},
+           given={Wikimedia},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{fullhash}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{fullhashraw}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{bibnamehash}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{authorbibnamehash}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{authornamehash}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{authorfullhash}{93d707cc77f037fd02e1c8cfa75317cf}
+      \strng{authorfullhashraw}{93d707cc77f037fd02e1c8cfa75317cf}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Illustrates the "Roentgenizdat" (Bone Music) phenomenon, where Soviet youth used discarded X-rays to record banned Western music, demonstrating early grassroots resistance to censorship.}
+      \field{title}{Rock on Bones - Roentgenizdat record}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Rock_on_Bones2.jpg/250px-Rock_on_Bones2.jpg
+      \endverb
+      \verb{url}
+      \verb https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Rock_on_Bones2.jpg/250px-Rock_on_Bones2.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{leningrad_rock_club_40th}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=62d3eb4b09f56fe52626f69bf6263562}{%
+           family={{DoppelHouse Press}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{fullhash}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{fullhashraw}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{bibnamehash}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{authorbibnamehash}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{authornamehash}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{authorfullhash}{62d3eb4b09f56fe52626f69bf6263562}
+      \strng{authorfullhashraw}{62d3eb4b09f56fe52626f69bf6263562}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Images from the Leningrad Rock Club, the institution that provided a controlled but vital space for Tsoi and other underground musicians to perform and gain a following under state supervision.}
+      \field{title}{40th Anniversary of Leningrad Rock Club}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://doppelhouse.com/40th-anniversary-of-leningrad-rock-club/
+      \endverb
+      \verb{url}
+      \verb https://doppelhouse.com/40th-anniversary-of-leningrad-rock-club/
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{tsoi_stingray_kasparyan_getty}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=55da1703bf0e4c32b79af835eb9c0064}{%
+           family={{Getty Images}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{fullhash}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{fullhashraw}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{bibnamehash}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{authorbibnamehash}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{authornamehash}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{authorfullhash}{55da1703bf0e4c32b79af835eb9c0064}
+      \strng{authorfullhashraw}{55da1703bf0e4c32b79af835eb9c0064}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Captures Tsoi with American singer Joanna Stingray, highlighting the crucial East-West cultural exchange that helped smuggle Soviet rock to the West via the "Red Wave" album.}
+      \field{title}{Viktor Tsoi, Joanna Stingray and Yuri Kasparyan Eating at an Outdoor Cafe}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.gettyimages.com/detail/news-photo/viktor-tsoi-joanna-stingray-and-yuri-kasparyan-eating-at-an-news-photo/1403548973
+      \endverb
+      \verb{url}
+      \verb https://www.gettyimages.com/detail/news-photo/viktor-tsoi-joanna-stingray-and-yuri-kasparyan-eating-at-an-news-photo/1403548973
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{tsoi_changes_screenshot}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=fa77f6694855546f461251b005ba9ff4}{%
+           family={{Kino (Band)}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{fullhash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{fullhashraw}{fa77f6694855546f461251b005ba9ff4}
+      \strng{bibnamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorbibnamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authornamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorfullhash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorfullhashraw}{fa77f6694855546f461251b005ba9ff4}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{A still from the performance of "I Want Changes," visually capturing the intensity and directness of Tsoi's demand for social reform that resonated with the dissatisfaction of the era.}
+      \field{title}{Screenshot of Viktor Tsoi from the "Khochu Peremen!" (I Want Changes) Music Video}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{1987}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=9srzeyd6HpI
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=9srzeyd6HpI
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{kino_gruppa_krovi_cover}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=fa77f6694855546f461251b005ba9ff4}{%
+           family={{Kino (Band)}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{fullhash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{fullhashraw}{fa77f6694855546f461251b005ba9ff4}
+      \strng{bibnamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorbibnamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authornamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorfullhash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorfullhashraw}{fa77f6694855546f461251b005ba9ff4}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{The cover art for the 1988 album "Blood Type" (Gruppa Krovi), representing the visual identity of the album that propelled Kino from underground fame to national stardom.}
+      \field{title}{Album Cover of Gruppa Krovi (Blood Type)}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{1988}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.amazon.co.jp/-/en/Kino-Group-Blood-Gruppa-Krovi/dp/B0002FO072
+      \endverb
+      \verb{url}
+      \verb https://www.amazon.co.jp/-/en/Kino-Group-Blood-Gruppa-Krovi/dp/B0002FO072
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{kino_posledniy_geroy_cover}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=fa77f6694855546f461251b005ba9ff4}{%
+           family={{Kino (Band)}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{fullhash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{fullhashraw}{fa77f6694855546f461251b005ba9ff4}
+      \strng{bibnamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorbibnamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authornamehash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorfullhash}{fa77f6694855546f461251b005ba9ff4}
+      \strng{authorfullhashraw}{fa77f6694855546f461251b005ba9ff4}
+      \field{extraname}{3}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{The cover art for "The Last Hero" album, used to illustrate the band's continued output and evolving aesthetic during the peak of Perestroika.}
+      \field{title}{Album Cover of ПоследниҶ героҶ (The Last Hero)}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{1989}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://images.genius.com/bc788848c1606d7026135bf0c21b0cf9.889x889x1.jpg
+      \endverb
+      \verb{url}
+      \verb https://images.genius.com/bc788848c1606d7026135bf0c21b0cf9.889x889x1.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{meduza_engineers_peremen}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b933055b6c40c29857669d483cdff493}{%
+           family={{Meduza}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b933055b6c40c29857669d483cdff493}
+      \strng{fullhash}{b933055b6c40c29857669d483cdff493}
+      \strng{fullhashraw}{b933055b6c40c29857669d483cdff493}
+      \strng{bibnamehash}{b933055b6c40c29857669d483cdff493}
+      \strng{authorbibnamehash}{b933055b6c40c29857669d483cdff493}
+      \strng{authornamehash}{b933055b6c40c29857669d483cdff493}
+      \strng{authorfullhash}{b933055b6c40c29857669d483cdff493}
+      \strng{authorfullhashraw}{b933055b6c40c29857669d483cdff493}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Shows the arrest of sound engineers in Belarus (2020) for playing Tsoi's "I Want Changes," demonstrating the song's continued political potency as an anthem against authoritarianism in the post-Soviet space.}
+      \field{title}{Two Engineers Arrested for Playing "I Want Changes" at a Pro-Lukashenko Rally in Minsk}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://meduza.io/image/attachments/images/005/782/304/large/xj-bdaokxNWwXog9xITVng.jpg
+      \endverb
+      \verb{url}
+      \verb https://meduza.io/image/attachments/images/005/782/304/large/xj-bdaokxNWwXog9xITVng.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{meehan2025lasthero}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=aae0797875067e0590d3002341cfce31}{%
+           family={Meehan},
+           familyi={M\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{aae0797875067e0590d3002341cfce31}
+      \strng{fullhash}{aae0797875067e0590d3002341cfce31}
+      \strng{fullhashraw}{aae0797875067e0590d3002341cfce31}
+      \strng{bibnamehash}{aae0797875067e0590d3002341cfce31}
+      \strng{authorbibnamehash}{aae0797875067e0590d3002341cfce31}
+      \strng{authornamehash}{aae0797875067e0590d3002341cfce31}
+      \strng{authorfullhash}{aae0797875067e0590d3002341cfce31}
+      \strng{authorfullhashraw}{aae0797875067e0590d3002341cfce31}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{annotation}{This article analyzes the lyrics of Viktor Tsoi through the lens of Jacques Rancière's theory of aesthetic distance to explore the sociopolitical consciousness of late Soviet youth counterculture.}
+      \field{journaltitle}{The Crown: Syracuse Honors Research Journal}
+      \field{number}{7}
+      \field{title}{The Last Hero: Analyzing {KINO}'s Rock Album as a Representation of Youth Sociopolitical Perspectives in the Late Soviet Period}
+      \field{volume}{2}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://surface.syr.edu/thecrown/vol2/iss1/7
+      \endverb
+      \verb{url}
+      \verb https://surface.syr.edu/thecrown/vol2/iss1/7
+      \endverb
+    \endentry
+    \entry{metalkingdom_tsoi_photo}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=92036d18fce799a074d0cfedea41c012}{%
+           family={{Metal Kingdom}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{92036d18fce799a074d0cfedea41c012}
+      \strng{fullhash}{92036d18fce799a074d0cfedea41c012}
+      \strng{fullhashraw}{92036d18fce799a074d0cfedea41c012}
+      \strng{bibnamehash}{92036d18fce799a074d0cfedea41c012}
+      \strng{authorbibnamehash}{92036d18fce799a074d0cfedea41c012}
+      \strng{authornamehash}{92036d18fce799a074d0cfedea41c012}
+      \strng{authorfullhash}{92036d18fce799a074d0cfedea41c012}
+      \strng{authorfullhashraw}{92036d18fce799a074d0cfedea41c012}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Depicts the visual style of the band Kino, highlighting their adoption of Western post-punk aesthetics which visually challenged the rigid norms of Soviet socialist realism.}
+      \field{title}{Viktor Tsoi Band Photo}
+      \field{urlday}{6}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.metalkingdom.net/band/img/2018/05/34641.jpg
+      \endverb
+      \verb{url}
+      \verb https://www.metalkingdom.net/band/img/2018/05/34641.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{soviet_rock_youth}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=08afdb621d857159a3e2458209fbc2da}{%
+           family={{Multimedia Art Museum, Moscow}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{08afdb621d857159a3e2458209fbc2da}
+      \strng{fullhash}{08afdb621d857159a3e2458209fbc2da}
+      \strng{fullhashraw}{08afdb621d857159a3e2458209fbc2da}
+      \strng{bibnamehash}{08afdb621d857159a3e2458209fbc2da}
+      \strng{authorbibnamehash}{08afdb621d857159a3e2458209fbc2da}
+      \strng{authornamehash}{08afdb621d857159a3e2458209fbc2da}
+      \strng{authorfullhash}{08afdb621d857159a3e2458209fbc2da}
+      \strng{authorfullhashraw}{08afdb621d857159a3e2458209fbc2da}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Depicts the Soviet youth counter-culture; this primary source evidences the large-scale social movement and collective identity formed around rock music and Tsoi's fanbase.}
+      \field{title}{Photograph of Soviet Youth Who Love Rock Music}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://mamm-mdf.ru/upload/iblock/89c/89ccffd6c350f4b03bcef89d5dd04e60.jpg
+      \endverb
+      \verb{url}
+      \verb https://mamm-mdf.ru/upload/iblock/89c/89ccffd6c350f4b03bcef89d5dd04e60.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{Pappa2014}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=5f960041c14a7a574efcc6399076668a}{%
+           family={Pappa},
+           familyi={P\bibinitperiod},
+           given={Aikaterini},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Utrecht University}%
+      }
+      \list{location}{1}{%
+        {Utrecht, Netherlands}%
+      }
+      \strng{namehash}{5f960041c14a7a574efcc6399076668a}
+      \strng{fullhash}{5f960041c14a7a574efcc6399076668a}
+      \strng{fullhashraw}{5f960041c14a7a574efcc6399076668a}
+      \strng{bibnamehash}{5f960041c14a7a574efcc6399076668a}
+      \strng{authorbibnamehash}{5f960041c14a7a574efcc6399076668a}
+      \strng{authornamehash}{5f960041c14a7a574efcc6399076668a}
+      \strng{authorfullhash}{5f960041c14a7a574efcc6399076668a}
+      \strng{authorfullhashraw}{5f960041c14a7a574efcc6399076668a}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{annotation}{This thesis explores how rock and roll served as a vital medium for self-expression and identity formation among Soviet youth, examining the genre's sociological impact and its role in reflecting sociopolitical beliefs during the final decades of the Cold War.}
+      \field{note}{Supervisor: Dr. Joes Segal. Cultural History program.}
+      \field{title}{Rock and Roll's Impact on Soviet Youth in the Cold War (1970--1991)}
+      \field{type}{Master's thesis}
+      \field{year}{2014}
+      \true{nocite}
+    \endentry
+    \entry{ramet1987soviet}{report}{}{}
+      \name{author}{2}{}{%
+        {{hash=11354a279db7e0be32586d71e0a3490a}{%
+           family={Ramet},
+           familyi={R\bibinitperiod},
+           given={Pedro},
+           giveni={P\bibinitperiod}}}%
+        {{hash=9af4eabefd5dae65dc20b678d1bb91ca}{%
+           family={Zamascikov},
+           familyi={Z\bibinitperiod},
+           given={Sergei},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Kennan Institute for Advanced Russian Studies, Woodrow Wilson International Center for Scholars}%
+      }
+      \list{location}{1}{%
+        {Washington, D.C.}%
+      }
+      \strng{namehash}{838fe9e7166dc8d9099e397741938a40}
+      \strng{fullhash}{838fe9e7166dc8d9099e397741938a40}
+      \strng{fullhashraw}{838fe9e7166dc8d9099e397741938a40}
+      \strng{bibnamehash}{838fe9e7166dc8d9099e397741938a40}
+      \strng{authorbibnamehash}{838fe9e7166dc8d9099e397741938a40}
+      \strng{authornamehash}{838fe9e7166dc8d9099e397741938a40}
+      \strng{authorfullhash}{838fe9e7166dc8d9099e397741938a40}
+      \strng{authorfullhashraw}{838fe9e7166dc8d9099e397741938a40}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{An analysis of the evolution of rock music in the USSR from the late 1950s through the early Gorbachev era, detailing its development from an underground youth counterculture into a significant social phenomenon.}
+      \field{number}{223}
+      \field{title}{The Soviet Rock Scene}
+      \field{type}{Occasional Paper}
+      \field{year}{1987}
+      \true{nocite}
+    \endentry
+    \entry{Schmelz2009}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=a89180e735e53a2922dbe8e57c93ddab}{%
+           family={Schmelz},
+           familyi={S\bibinitperiod},
+           given={Peter\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{fullhash}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{fullhashraw}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{bibnamehash}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{authorbibnamehash}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{authornamehash}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{authorfullhash}{a89180e735e53a2922dbe8e57c93ddab}
+      \strng{authorfullhashraw}{a89180e735e53a2922dbe8e57c93ddab}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780190450991}
+      \field{note}{An exploration of the rise of unofficial Soviet music during the Khrushchev Thaw, focusing on how composers like Schnittke and Gubaidulina adopted Western avant-garde techniques to find creative freedom within the USSR.}
+      \field{title}{Such Freedom, If Only Musical: Unofficial Soviet Music during the Thaw}
+      \field{year}{2009}
+      \true{nocite}
+    \endentry
+    \entry{TsoiGruppaKrovi2009}{misc}{}{}
+      \name{author}{2}{}{%
+        {{hash=e657f9093e7d2d7d91b2fc0fb6b6bbae}{%
+           family={Tsoi},
+           familyi={T\bibinitperiod},
+           given={Viktor},
+           giveni={V\bibinitperiod}}}%
+        {{hash=acb3a05894b7c57412b2d7e911e17dd7}{%
+           family={Kino},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{fullhash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{fullhashraw}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{bibnamehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authorbibnamehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authornamehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authorfullhash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authorfullhashraw}{1a9753153c468ad820a755f6c92f2ef6}
+      \field{extraname}{1}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{YouTube video, uploaded by Sergei Dmitrijev}
+      \field{note}{Accessed: 2024-05-22}
+      \field{title}{Gruppa Krovi (Blood Type)}
+      \field{year}{2009}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=RcQuuvMHbOM
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=RcQuuvMHbOM
+      \endverb
+    \endentry
+    \entry{TsoiPeremen2023}{misc}{}{}
+      \name{author}{2}{}{%
+        {{hash=e657f9093e7d2d7d91b2fc0fb6b6bbae}{%
+           family={Tsoi},
+           familyi={T\bibinitperiod},
+           given={Viktor},
+           giveni={V\bibinitperiod}}}%
+        {{hash=acb3a05894b7c57412b2d7e911e17dd7}{%
+           family={Kino},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{fullhash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{fullhashraw}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{bibnamehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authorbibnamehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authornamehash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authorfullhash}{1a9753153c468ad820a755f6c92f2ef6}
+      \strng{authorfullhashraw}{1a9753153c468ad820a755f6c92f2ef6}
+      \field{extraname}{2}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{YouTube video, uploaded by Cinema Concern Mosfilm}
+      \field{note}{Accessed: 2024-05-22}
+      \field{title}{"Peremen!" (Fragment from the film "Assa")}
+      \field{year}{2023}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=erJ1ce5iQ0s
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=erJ1ce5iQ0s
+      \endverb
+    \endentry
+    \entry{tsoi_art_photo}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=7abdb241e1de0800fcf39bf22dcec659}{%
+           family={{Viktor Tsoi}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{fullhash}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{fullhashraw}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{bibnamehash}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{authorbibnamehash}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{authornamehash}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{authorfullhash}{7abdb241e1de0800fcf39bf22dcec659}
+      \strng{authorfullhashraw}{7abdb241e1de0800fcf39bf22dcec659}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{An artistic portrait of Viktor Tsoi used to visualize his status as a cultural icon and the "tragic hero" archetype in modern Russian history.}
+      \field{title}{Artistic Portrait of Viktor Tsoi}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdc-gMyPv_rjJ8JrzlnN5h8PK-90JF8E0yY17N_lP8vqwhSNTL
+      \endverb
+      \verb{url}
+      \verb https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdc-gMyPv_rjJ8JrzlnN5h8PK-90JF8E0yY17N_lP8vqwhSNTL
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{tsoi_wall_2022}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e0dedb40dda8df32fd056b6b6551502b}{%
+           family={{Wikimedia Commons}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{fullhash}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{fullhashraw}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{bibnamehash}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{authorbibnamehash}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{authornamehash}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{authorfullhash}{e0dedb40dda8df32fd056b6b6551502b}
+      \strng{authorfullhashraw}{e0dedb40dda8df32fd056b6b6551502b}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Shows the "Tsoi Wall" in Moscow, a spontaneous memorial that serves as physical evidence of Tsoi's enduring legacy and the lasting impact of his music on Russian society.}
+      \field{title}{Photograph of the Tsoi Wall}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Tsoi_Wall_2022.jpg/330px-Tsoi_Wall_2022.jpg
+      \endverb
+      \verb{url}
+      \verb https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Tsoi_Wall_2022.jpg/330px-Tsoi_Wall_2022.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{article}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ab85b7a7dabbdead4a69aa0241de2a48}{%
+           family={Zaytseva},
+           familyi={Z\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{fullhash}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{fullhashraw}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{bibnamehash}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{authorbibnamehash}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{authornamehash}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{authorfullhash}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \strng{authorfullhashraw}{ab85b7a7dabbdead4a69aa0241de2a48}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{01}
+      \field{title}{The legitimation of rock music in the Soviet Union in the 1970s and 1980s: Its protagonists, reasons, and institutions}
+      \field{volume}{49}
+      \field{year}{2008}
+      \true{nocite}
+      \field{pages}{651\bibrangedash 680}
+      \range{pages}{30}
+    \endentry
+    \entry{zemlyane_photo_2022}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=9b346f578563233bb1810942126aef8f}{%
+           family={{Zemlyane (Band)}},
+           familyi={Z\bibinitperiod}}}%
+      }
+      \strng{namehash}{9b346f578563233bb1810942126aef8f}
+      \strng{fullhash}{9b346f578563233bb1810942126aef8f}
+      \strng{fullhashraw}{9b346f578563233bb1810942126aef8f}
+      \strng{bibnamehash}{9b346f578563233bb1810942126aef8f}
+      \strng{authorbibnamehash}{9b346f578563233bb1810942126aef8f}
+      \strng{authornamehash}{9b346f578563233bb1810942126aef8f}
+      \strng{authorfullhash}{9b346f578563233bb1810942126aef8f}
+      \strng{authorfullhashraw}{9b346f578563233bb1810942126aef8f}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Shows the band Zemlyane, an official "VIA" (Vocal-Instrumental Ensemble), contrasting state-sanctioned, censored pop music with the authentic underground rock of Tsoi and Kino.}
+      \field{title}{Photograph of the Soviet and Russian Rock Group Zemlyane}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://go.zvuk.com/thumb/1000x0/filters:quality(75)/imgs/2022/08/25/13/5556818/f7982524e5cae1f268bb76c2c38f4754897d37ae.jpg
+      \endverb
+      \verb{url}
+      \verb https://go.zvuk.com/thumb/1000x0/filters:quality(75)/imgs/2022/08/25/13/5556818/f7982524e5cae1f268bb76c2c38f4754897d37ae.jpg
+      \endverb
+      \keyw{image,primary}
+    \endentry
+    \entry{moscow_conservatory_rock_archive}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=23e1ff45c046a4b9ef1af6babd301452}{%
+           family={{ГрановскиҶ Наум СамоҶлович}},
+           familyi={Г\bibinitperiod}}}%
+      }
+      \strng{namehash}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{fullhash}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{fullhashraw}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{bibnamehash}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{authorbibnamehash}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{authornamehash}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{authorfullhash}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{authorfullhashraw}{23e1ff45c046a4b9ef1af6babd301452}
+      \field{sortinit}{Г}
+      \field{sortinithash}{c5a772f362f759c048c1f27b275f0dbf}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{Archival material connected to the Moscow Conservatory, used to illustrate the formal cultural setting of Soviet music life during the 1980s.}
+      \field{title}{Archive on the Rock Music Festivals at the Moscow Conservatory}
+      \field{urlday}{7}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{1980--1989}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.prlib.ru/en/item/761826
+      \endverb
+      \verb{url}
+      \verb https://www.prlib.ru/en/item/761826
+      \endverb
+      \keyw{image,primary}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
