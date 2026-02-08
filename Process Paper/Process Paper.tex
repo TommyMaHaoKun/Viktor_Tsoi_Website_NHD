@@ -1,10 +1,11 @@
 \documentclass{article}
 \usepackage{graphicx} % Required for inserting images
+\usepackage[margin=0.8in]{geometry}
 \usepackage[utf8]{inputenc}
 \usepackage[T2A]{fontenc}
 \usepackage[russian]{babel}
 
-\usepackage[style=authortitle,sorting=none,backend=biber]{biblatex}
+\usepackage[style=numeric,sorting=byname,backend=biber,defernumbers=true]{biblatex}
 \addbibresource{references.bib}
 \DeclareSortingScheme{byname}{%
   \sort{\field{sortname}\field{author}\field{editor}\field{translator}}%
@@ -37,17 +38,16 @@ I incorporated images of Viktor Tsoi, album covers, and songs to enhance the ove
 Victor Tsoi's rock music served as a cultural reaction against the rigid and authoritarian Soviet system, expressing the poplar will for Reform during the Perestroika era, and ultimately catalyzing a significant cultural revolution that became the musical symbol for the collapse of the Soviet Union.
 
 \section{Annotated Bibliography}
-\nocite{*}
-
 \subsection*{Primary Sources}
 \subsubsection*{Images}
-\printbibliography[heading=none,keyword={image},sorting=byname]
+\nocite{*}
+\printbibliography[heading=none,keyword={image},sorting=byname,resetnumbers=true]
 
 \subsubsection*{Audio / Video}
-\printbibliography[heading=none,type={misc},sorting=byname]
+\printbibliography[heading=none,type={misc},sorting=byname,resetnumbers=true]
 
 \subsection*{Secondary Sources}
 \subsubsection*{Text (Papers / Books)}
-\printbibliography[heading=none,notkeyword={image},nottype={misc},sorting=byname]
+\printbibliography[heading=none,notkeyword={image},nottype={misc},sorting=byname,resetnumbers=true]
 
 \end{document}
