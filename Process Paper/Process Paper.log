@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.28)  7 FEB 2026 19:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.28)  8 FEB 2026 14:53
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -373,7 +373,7 @@ Package biblatex Info: ... file 'blx-dm.def' found.
 File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex style data model...
-Package biblatex Info: ... file 'numeric.dbx' not found.
+Package biblatex Info: ... file 'authortitle.dbx' not found.
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
 \c@afterword=\count333
@@ -481,10 +481,10 @@ File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 \biburllcskip=\muskip21
 \c@smartand=\count409
 )
-Package biblatex Info: Trying to load bibliography style 'numeric'...
-Package biblatex Info: ... file 'numeric.bbx' found.
- (c:/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/numeric.bbx
-File: numeric.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'authortitle'...
+Package biblatex Info: ... file 'authortitle.bbx' found.
+ (c:/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/authortitle.bbx
+File: authortitle.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
  (c:/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
@@ -492,21 +492,17 @@ File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 \c@bbx:relatedcount=\count410
 \c@bbx:relatedtotal=\count411
 ))
-Package biblatex Info: Trying to load citation style 'numeric'...
-Package biblatex Info: ... file 'numeric.cbx' found.
- (c:/texlive/2025/texmf-dist/tex/latex/biblatex/cbx/numeric.cbx
-File: numeric.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
+Package biblatex Info: Trying to load citation style 'authortitle'...
+Package biblatex Info: ... file 'authortitle.cbx' found.
+ (c:/texlive/2025/texmf-dist/tex/latex/biblatex/cbx/authortitle.cbx
+File: authortitle.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
 Package biblatex Info: Redefining '\footcitetext'.
 Package biblatex Info: Redefining '\smartcite'.
-Package biblatex Info: Redefining '\supercite'.
 Package biblatex Info: Redefining '\textcite'.
 Package biblatex Info: Redefining '\textcites'.
-Package biblatex Info: Redefining '\cites'.
-Package biblatex Info: Redefining '\parencites'.
-Package biblatex Info: Redefining '\smartcites'.
 )
 Package biblatex Info: Trying to load configuration file...
 Package biblatex Info: ... file 'biblatex.cfg' found.
@@ -531,6 +527,10 @@ Package: xparse 2025-10-09 L3 Experimental document command parser
 Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
 ))
 
+Package biblatex Warning: '\DeclareSortingScheme' is deprecated.
+(biblatex)                Please use '\DeclareSortingTemplate'.
+
+
 Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
 (biblatex)                Loading 'csquotes' recommended.
 
@@ -542,22 +542,22 @@ Package babel Info: 'russian' activates 'russian' shorthands.
 )
 \openout1 = `"Process Paper.aux"'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
  (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count415
@@ -577,7 +577,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Info: Redefining \th on input line 13.
+LaTeX Info: Redefining \th on input line 20.
 Package biblatex Info: Trying to load language 'russian'...
 Package biblatex Info: ... file 'russian.lbx' found.
  (c:/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/russian.lbx
@@ -591,14 +591,14 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file '"Process Paper".bbl' found.
  (./Process Paper.bbl)
-Package biblatex Info: Reference section=0 on input line 13.
-Package biblatex Info: Reference segment=0 on input line 13.
+Package biblatex Info: Reference section=0 on input line 20.
+Package biblatex Info: Reference segment=0 on input line 20.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 15.
+(Font)              <12> on input line 22.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 15.
+(Font)              <8> on input line 22.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 15.
+(Font)              <6> on input line 22.
  [1
 
 {c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t2a.enc}]
@@ -606,71 +606,76 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 Package biblatex Warning: 'sorting' option to '\printbibliography' is no longer supported.
 (biblatex)                Please use 'sorting' option to '\newrefcontext'.
 
-LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 28.
+LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 35.
 (c:/texlive/2025/texmf-dist/tex/latex/cyrillic/t2acmtt.fd
 File: t2acmtt.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 28.
+(Font)              <7> on input line 35.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 28.
+(Font)              <5> on input line 35.
 
-Overfull \hbox (0.36255pt too wide) in paragraph at lines 28--28
-\T2A/cmr/m/n/10 where Soviet youth used discarded X-rays to record banned Western music,
+Overfull \hbox (3.05756pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/n/10 with the Soviet youth and become a figurehead for the Perestroika-era cultural
  []
 
 
-Overfull \hbox (4.12099pt too wide) in paragraph at lines 28--28
-\T2A/cmtt/m/n/10 eating -[] at -[] an -[] news -[] photo / 1403548973$ \T2A/cmr/m/n/10 (да-та обр. 07.02.2026). Captures
+Overfull \hbox (2.95134pt too wide) in paragraph at lines 35--35
+[][]\T2A/cmr/m/n/10 DoppelHouse Press. \T2A/cmr/m/it/10 40th Anniversary of Leningrad Rock Club\T2A/cmr/m/n/10 . 2021. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https :
+ []
+
+
+Overfull \hbox (16.83447pt too wide) in paragraph at lines 35--35
+[][]\T2A/cmr/m/n/10 Meduza. \T2A/cmr/m/it/10 Two Engineers Arrested for Playing "I Want Changes"at a Pro-Lukashenko
+ []
+
+
+Overfull \hbox (4.1684pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/n/10 Tsoi's "I Want Changes,"demonstrating the song's continued political potency
  []
 
 [2]
-Overfull \hbox (4.53706pt too wide) in paragraph at lines 28--28
-\T2A/cmtt/m/n/10 watch ? v = 9srzeyd6HpI$ \T2A/cmr/m/n/10 (да-та обр. 07.02.2026). A still from the performance
+Overfull \hbox (14.13765pt too wide) in paragraph at lines 35--35
+[][]\T2A/cmr/m/n/10 Metal Kingdom. \T2A/cmr/m/it/10 Viktor Tsoi Band Photo\T2A/cmr/m/n/10 . 2018. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / www . metalkingdom .
  []
 
 
-Overfull \hbox (12.51512pt too wide) in paragraph at lines 28--28
-\T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / images . genius . com / bc788848c1606d7026135bf0c21b0cf9 .
+Overfull \hbox (121.5364pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/it/10 Music\T2A/cmr/m/n/10 . 2026. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / mamm -[] mdf . ru / upload / iblock / 89c / 89ccffd6c350f4b03bcef89d5dd04e60 .
  []
 
 
-Overfull \hbox (18.63586pt too wide) in paragraph at lines 28--28
-\T2A/cmr/m/n/10 (2020) for playing Tsoi's "I Want Changes,"demonstrating the song's continued
+Overfull \hbox (1.43224pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/it/10 Music Video\T2A/cmr/m/n/10 . 1988. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / www . youtube . com / watch ? v = 01tPfCNfYLg$
  []
 
 
-Overfull \hbox (7.613pt too wide) in paragraph at lines 28--28
-\T2A/cmtt/m/n/10 metalkingdom . net / band / img / 2018 / 05 / 34641 . jpg$ \T2A/cmr/m/n/10 (да-та обр. 06.02.2026).
+Overfull \hbox (1.85838pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/n/10 (да-та обр. 07.02.2026). Visual documentation from the "Gruppa Krovi"music
  []
 
 
-Overfull \hbox (14.55112pt too wide) in paragraph at lines 28--28
-[]\T2A/cmr/m/n/10 Viktor Tsoi. \T2A/cmr/m/it/10 Artistic Portrait of Viktor Tsoi\T2A/cmr/m/n/10 . 2026. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / encrypted -[]
+Overfull \hbox (1.43224pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/it/10 Music Video\T2A/cmr/m/n/10 . 1987. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / www . youtube . com / watch ? v = 9srzeyd6HpI$
  []
 
 
-Overfull \hbox (6.97229pt too wide) in paragraph at lines 28--28
-\T2A/cmtt/m/n/10 tbn1 . gstatic . com / images ? q = tbn : ANd9GcSdc -[] gMyPv _ rjJ8JrzlnN5h8PK -[]
+Overfull \hbox (19.06252pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/n/10 (да-та обр. 07.02.2026). A still from the performance of "I Want Changes,"visually
  []
 
 [3]
-Overfull \hbox (19.15591pt too wide) in paragraph at lines 28--28
-[]\T2A/cmr/m/n/10 Zemlyane (Band). \T2A/cmr/m/it/10 Photograph of the Soviet and Russian Rock Group Zemlyane\T2A/cmr/m/n/10 .
+Overfull \hbox (6.80997pt too wide) in paragraph at lines 35--35
+\T2A/cmr/m/n/10 Illustrates the "Roentgenizdat"(Bone Music) phenomenon, where Soviet youth
  []
 
 
-Overfull \hbox (0.77463pt too wide) in paragraph at lines 28--28
-\T2A/cmr/m/n/10 2022. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / go . zvuk . com / thumb / 1000x0 / filters : quality(75 )
- []
-
-
-Overfull \hbox (42.71332pt too wide) in paragraph at lines 28--28
+Overfull \hbox (32.16156pt too wide) in paragraph at lines 35--35
 \T2A/cmtt/m/n/10 /imgs / 2022 / 08 / 25 / 13 / 5556818 / f7982524e5cae1f268bb76c2c38f4754897d37ae .
  []
 
 
-Overfull \hbox (19.06462pt too wide) in paragraph at lines 28--28
+Overfull \hbox (8.51286pt too wide) in paragraph at lines 35--35
 \T2A/cmtt/m/n/10 jpg$ \T2A/cmr/m/n/10 (да-та обр. 07.02.2026). Shows the band Zemlyane, an official "VIA"(Vocal-
  []
 
@@ -679,41 +684,35 @@ Package biblatex Warning: 'sorting' option to '\printbibliography' is no longer 
 (biblatex)                Please use 'sorting' option to '\newrefcontext'.
 
 
-Overfull \hbox (3.80734pt too wide) in paragraph at lines 30--30
-\T2A/cmr/m/n/10 (2011), с. 143^^V164. \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 http : / / scholarcommons . scu . edu / historical -[]
+Overfull \hbox (8.37366pt too wide) in paragraph at lines 37--37
+[][]\T2A/cmr/m/n/10 Albright, Neal. ``A Policy of Rock: How Rock and Roll Undermined the Communist
  []
 
 
-Overfull \hbox (5.90448pt too wide) in paragraph at lines 30--30
-[]\T2A/cmr/m/n/10 Rebecca Diane Anderson. ``Viktor Tsoi, Rock Star as Soviet Hero: Individual
+Overfull \hbox (15.34418pt too wide) in paragraph at lines 37--37
+[][]\T2A/cmr/m/n/10 Meehan, Anna. ``The Last Hero: Analyzing KINO's Rock Album as a Representation
  []
 
 
-Overfull \hbox (9.12701pt too wide) in paragraph at lines 30--30
-\T2A/cmr/m/n/10 Resistance in the Lermontov Tradition''. Master's thesis. Edmonton, Alberta:
+Overfull \hbox (9.63959pt too wide) in paragraph at lines 37--37
+\T2A/cmr/m/it/10 Crown: Syracuse Honors Research Journal \T2A/cmr/m/n/10 2.7 (2025). \T2A/cmr/m/sc/10 url\T2A/cmr/m/n/10 : $\T2A/cmtt/m/n/10 https : / / surface .
  []
 
 
-Overfull \hbox (0.6958pt too wide) in paragraph at lines 30--30
-\T2A/cmr/m/n/10 an underground youth counterculture into a significant social phenomenon.
- []
-
-
-Overfull \hbox (11.92747pt too wide) in paragraph at lines 30--30
+Overfull \hbox (1.37572pt too wide) in paragraph at lines 37--37
 \T2A/cmr/m/n/10 Washington, D.C.: Kennan Institute for Advanced Russian Studies, Woodrow
  []
 
-[4]
+
+Overfull \hbox (3.60242pt too wide) in paragraph at lines 37--37
+\T2A/cmr/m/n/10 Khrushchev Thaw, focusing on how composers like Schnittke and Gubaidulina
+ []
+
 
 Package biblatex Warning: 'sorting' option to '\printbibliography' is no longer supported.
 (biblatex)                Please use 'sorting' option to '\newrefcontext'.
 
-
-Overfull \hbox (0.80879pt too wide) in paragraph at lines 32--32
-[]\T2A/cmr/m/n/10 Viktor Tsoi и Kino. \T2A/cmr/m/it/10 "Peremen!"(Fragment from the film "Assa")\T2A/cmr/m/n/10 . YouTube
- []
-
-[5] (./Process Paper.aux)
+[4] [5] (./Process Paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -723,15 +722,15 @@ Package logreq Info: Writing requests to '"Process Paper".run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 11819 strings out of 467533
- 225003 string characters out of 5423668
- 1077156 words of memory out of 5000000
- 40635 multiletter control sequences out of 15000+600000
+ 11776 strings out of 467533
+ 222440 string characters out of 5423668
+ 1077740 words of memory out of 5000000
+ 40592 multiletter control sequences out of 15000+600000
  638084 words of font info for 59 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  63i,6n,70p,997b,1688s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfcc1000.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb>
-Output written on "Process Paper.pdf" (5 pages, 193371 bytes).
+Output written on "Process Paper.pdf" (5 pages, 193020 bytes).
 PDF statistics:
  66 PDF objects out of 1000 (max. 8388607)
  40 compressed objects within 1 object stream
