@@ -144,7 +144,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{addendum}{The cover art for "The Last Hero" album, used to illustrate the band's continued output and evolving aesthetic during the peak of Perestroika.}
-      \field{title}{Album Cover of ПоследниҶ героҶ (The Last Hero)}
+      \field{title}{Album Cover of Последний герой (The Last Hero)}
       \field{urlday}{7}
       \field{urlmonth}{2}
       \field{urlyear}{2026}
@@ -263,18 +263,21 @@
     \endentry
     \entry{moscow_conservatory_rock_archive}{online}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=23e1ff45c046a4b9ef1af6babd301452}{%
-           family={{ГрановскиҶ Наум СамоҶлович}},
-           familyi={Г\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=3d2e0170ca536b88b07479796d1ba0c0}{%
+           family={Грановский},
+           familyi={Г\bibinitperiod},
+           given={Наум\bibnamedelima Самойлович},
+           giveni={Н\bibinitperiod\bibinitdelim С\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{fullhash}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{fullhashraw}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{bibnamehash}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{authorbibnamehash}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{authornamehash}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{authorfullhash}{23e1ff45c046a4b9ef1af6babd301452}
-      \strng{authorfullhashraw}{23e1ff45c046a4b9ef1af6babd301452}
+      \strng{namehash}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{fullhash}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{fullhashraw}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{bibnamehash}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{authorbibnamehash}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{authornamehash}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{authorfullhash}{3d2e0170ca536b88b07479796d1ba0c0}
+      \strng{authorfullhashraw}{3d2e0170ca536b88b07479796d1ba0c0}
       \field{sortinit}{9}
       \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
@@ -592,7 +595,7 @@
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{annotation}{This article argues that Western rock music and the technology behind it—specifically electricity—undermined Soviet ideology by fostering a cultural rebellion that highlighted the technological and social superiority of the West.}
+      \field{annotation}{This article argues that Western rock music and the technology behind it--specifically electricity--undermined Soviet ideology by fostering a cultural rebellion that highlighted the technological and social superiority of the West.}
       \field{journaltitle}{Historical Perspectives: Santa Clara University Undergraduate Journal of History, Series II}
       \field{number}{14}
       \field{title}{A Policy of Rock: How Rock and Roll Undermined the Communist Revolution in Cold War Russia}
@@ -696,7 +699,7 @@
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{annotation}{This article analyzes the lyrics of Viktor Tsoi through the lens of Jacques Rancière's theory of aesthetic distance to explore the sociopolitical consciousness of late Soviet youth counterculture.}
+      \field{annotation}{This article analyzes the lyrics of Viktor Tsoi through the lens of Jacques Ranciere's theory of aesthetic distance to explore the sociopolitical consciousness of late Soviet youth counterculture.}
       \field{journaltitle}{The Crown: Syracuse Honors Research Journal}
       \field{number}{7}
       \field{title}{The Last Hero: Analyzing {KINO}'s Rock Album as a Representation of Youth Sociopolitical Perspectives in the Late Soviet Period}

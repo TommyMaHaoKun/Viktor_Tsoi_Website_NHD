@@ -1,18 +1,19 @@
 \documentclass{article}
 \usepackage{graphicx} % Required for inserting images
-\usepackage[utf8]{inputenc} 
-\usepackage[T2A]{fontenc}   
-\usepackage[russian]{babel} 
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[russian]{babel}
 
-\usepackage[style=authortitle,sorting=none,backend=biber]{biblatex} % 引用样式可以根据需要修�?
+\usepackage[style=authortitle,sorting=none,backend=biber]{biblatex}
 \addbibresource{references.bib}
-\DeclareNameAlias{sortname}{family-given}
-\DeclareNameAlias{default}{family-given} % 添加你的 .bib 文件
 \DeclareSortingScheme{byname}{%
   \sort{\field{sortname}\field{author}\field{editor}\field{translator}}%
   \sort{\field{sorttitle}\field{title}}%
   \sort{\field{year}}%
 }
+\DeclareNameAlias{sortname}{family-given}
+\DeclareNameAlias{default}{family-given}
+
 \title{Process Paper}
 \author{Haokun Ma}
 \date{February 2026}
@@ -22,27 +23,31 @@
 \maketitle
 
 \section{Why did I choose this topic?}
-I always admired the brave people that resisted and called for revolution from violent tyranny. For example, I am a great fan of WWII, and I studied about the French Resistance in depth. However, I realized that tyranny is not just apparent like the Nazi, but also exists in more subtle forms, so does resistance. As a fan of various music types, I wondered how music acted as a form of resistance and social change in history. When I am studying about the collapse of the Soviet Union, I found out that Viktor Tsoi, my favorite rock musician, played a significant role in inspiring the youth to challenge the oppressive regime during the Perestroika period. His songs, such as "Blood Type" and "I Want Changes" were not just popular hits but also anthems of resistance that resonated with the youth generation. This motivated me to explore deeply about Viktor Tsoi in a braod history context.
+I always admired the brave people that resisted and called for revolution from violent tyranny. For example, I am a great fan of WWII, and I studied about the French Resistance in depth. However, I realized that tyranny is not just apparent like the Nazi, but also exists in more subtle forms, so does resistance. As a fan of various music types, I wondered how music acted as a form of resistance and social change in history. When I am studying about the collapse of the Soviet Union, I found out that Viktor Tsoi, my favorite rock musician, played a significant role in inspiring the youth to challenge the oppressive regime during the Perestroika period. His songs, such as "Blood Type"and "I Want Changes"were not just popular hits but also anthems of resistance that resonated with the youth generation. This motivated me to explore deeply about Viktor Tsoi in a braod history context.
+
 \section{How did I conduct the research?}
 To conduct my research, I classified two main aspects: Viktor Tsoi himself and the broad historical and cultural context in the Soviet Union after WWII until its collapse. First, I researched Soviet cultural policies, such as censorship during the Cold War, from Stalin's socialist realism to Khrushchev's Thaw and Brezhnev's Stagnation, and finally Gorbachev's Perestroika and Glasnost. I also examined official news articles to understand the government's attitude towards unofficial music during these periods. Second, I researched Viktor Tsoi's life, music, and influence by studying biographies and listening to his albums to understand his music style and lyrics. I then analyzed his lyrics within historical contexts such as the Soviet-Afghan War and Perestroika.
+
 \section{How did I present the project?}
-I made a website to present my project because it allows me to combine text, images, and audio to create an engaging and interactive experience for the audience. I used HTML and CSS to design the layout and style of the website. I incorporated images of Viktor Tsoi, album covers, and songs to enhance the overall experience. I structured the navigation linearly: from the background of censorship to the reform and finally the long-term legacy of Viktor Tsoi. 
+I made a website to present my project because it allows me to combine text, images, and audio to create an engaging and interactive experience for the audience. I used HTML and CSS to design the layout and style of the website.
+
+I incorporated images of Viktor Tsoi, album covers, and songs to enhance the overall experience. I structured the navigation linearly: from the background of censorship to the reform and finally the long-term legacy of Viktor Tsoi.
+
 \section{Core Historical Argument}
-Victor Tsoi’s rock music served as a cultural reaction against the rigid and authoritarian Soviet system, expressing the poplar will for Reform during the Perestroika era, and ultimately catalyzing a significant cultural revolution that became the musical symbol for the collapse of the Soviet Union.
+Victor Tsoi's rock music served as a cultural reaction against the rigid and authoritarian Soviet system, expressing the poplar will for Reform during the Perestroika era, and ultimately catalyzing a significant cultural revolution that became the musical symbol for the collapse of the Soviet Union.
+
 \section{Annotated Bibliography}
-\nocite{*} % 强制显示 references.bib 中的所有条目，无论文中是否引用
-\subsection*{Images}
+\nocite{*}
+
+\subsection*{Primary Sources}
+\subsubsection*{Images}
 \printbibliography[heading=none,keyword={image},sorting=byname]
-\subsubsection*{Text (Papers / Books)}
-\printbibliography[heading=none,notkeyword={image},nottype={misc},sorting=byname]
+
 \subsubsection*{Audio / Video}
 \printbibliography[heading=none,type={misc},sorting=byname]
+
+\subsection*{Secondary Sources}
+\subsubsection*{Text (Papers / Books)}
+\printbibliography[heading=none,notkeyword={image},nottype={misc},sorting=byname]
+
 \end{document}
-
-
-
-
-
-
-
-
